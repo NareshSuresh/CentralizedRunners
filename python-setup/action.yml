@@ -10,4 +10,4 @@ runs:
   steps:
     - uses: actions/setup-python@v5
       with:
-        node-version: ${{ inputs.python-version }}
+        python-version: ${{ inputs.python-version }}
