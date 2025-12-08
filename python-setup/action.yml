@@ -1,0 +1,13 @@
+name: Pyhton Setup
+description: Sets up Node with desired version.
+inputs:
+  python-version:
+    required: true
+    type: string
+
+runs:
+  using: "composite"
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        node-version: ${{ inputs.python-version }}
